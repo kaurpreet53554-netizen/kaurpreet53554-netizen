@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋 I'm Raj Kaur
+🎓 Business Administration Graduate 
+🎓Starting Master’s in Business Analytics & AI – Fall 2026
+📊 Aspiring Business & Data Analyst  
+💼 Client Relationship Consultant II at U.S. Bank  
+📍 Kansas, USA
 
-<!--
-**kaurpreet53554-netizen/kaurpreet53554-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Passionate about business analytics, finance, and technology.  
+Currently learning SQL, Python, Power BI, and AI while building projects in data analytics and business intelligence.
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Excel
+- SQL
+- Python
+- Power BI
+- Financial Analysis
+- Data Visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Business Analytics & AI
+- Machine Learning
+- Dashboard Development
+
+## 🏆 Honors
+- Delta Mu Delta Honor Society
+- Phi Theta Kappa
+- NSLS Member
+
+## 🤝 Connect With Me
+🔗 LinkedIn: www.linkedin.com/in/rajkaurbusiness
